@@ -1,0 +1,25 @@
+#app{
+  display: grid;
+  grid-template-columns: 67.21%  32.79%;
+
+  height: 100vh;
+  overflow: hidden;
+}
+
+
+main{
+  overflow: auto;
+
+  padding: 5rem 8rem;
+
+}
+
+aside{
+  padding: 2rem;
+  
+  background-image: url(../assets/images/Background.svg);
+  background-repeat:no-repeat;
+  background-position:;
+  border-radius: 12px;
+
+}
