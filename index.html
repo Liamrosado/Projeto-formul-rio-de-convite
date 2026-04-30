@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="PT-BR">
+<html lang="pt-BR">
 <head>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -32,7 +32,63 @@
     </aside>
         
     <main>
-      <div class="container">main</div>
+
+      <h1>Crie seu convite</h1>
+      <form>
+        <fieldset class="info">
+          <legend>
+            <img src="assets/icons/calendar.svg" alt="calendario">Sobre o evento
+          </legend>
+          
+          <div class="input-wrapper">
+            <label for="tiltle">Título</label>
+            <input 
+            id="title" 
+            name="title" 
+            type="text"
+            placeholder="Nome do evento">
+          </div>
+
+          <div class="input-wrapper flex">
+            <label for="date">Inicío</label>
+            <input 
+            id="date" 
+            name="date" 
+            type="datetime-local"
+            lang="pt-BR">
+
+            <label for="date">Fim</label>
+            <input 
+            id="date" 
+            name="date" 
+            type="datetime-local"
+            lang="pt-BR">
+          </div>
+
+
+          <div class="button-wrapper">
+            <label for="type">Tipo</label>
+            <button><img src="assets/icons/building-2.svg" alt="">Presencial</button>
+            <button><img src="assets/icons/video.svg" alt="">Online</button>
+          </div>
+
+          <div class="input-wrapper">
+            <label for="address">Local</label>
+            <input 
+            id="address" 
+            name="address" 
+            type="search"
+            placeholder="Link ou endereço">
+          </div>
+
+          <div class="textarea-wrapper">
+            <label for="about">Descrição</label>
+            <textarea name="about" id="about"
+            placeholder="Escreva sobre os detalhes do evento"></textarea>
+          </div>
+
+        </fieldset>
+      </form>
     </main>
     
     
