@@ -15,10 +15,13 @@ main{
   max-width:51.25rem ;
   margin: 1.25rem;
 
-  padding: 10.31rem 8.12rem 5rem ;
+  
+  padding: 10.31rem 8.12rem;
   
   background-color: #212427 ;
-  border-radius: 12px ;
+  border-radius: 12px;
+
+  
 }
 
 aside{

@@ -1,0 +1,18 @@
+#time{
+display: flex;
+
+
+  & label[for="date-inicio"], label[for="date-fim"] {
+  width: 0;
+  }
+
+  
+
+  & input[id="date-inicio"]{
+    margin-top: 1.93rem;
+    margin-right: 1rem;
+  }
+  & input[id="date-fim"]{
+    margin-top: 1.93rem;
+  }
+}

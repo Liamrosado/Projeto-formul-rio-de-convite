@@ -32,7 +32,7 @@
     </aside>
         
     <main>
-
+      
       <h1>Crie seu convite</h1>
       <form>
         <fieldset class="info">
@@ -49,17 +49,17 @@
             placeholder="Nome do evento">
           </div>
 
-          <div class="input-wrapper flex">
-            <label for="date">Inicío</label>
+          <div class="input-wrapper" id="time">
+            <label for="date-inicio">Inicío</label>
             <input 
-            id="date" 
+            id="date-inicio" 
             name="date" 
             type="datetime-local"
             lang="pt-BR">
 
-            <label for="date">Fim</label>
+            <label for="date-fim">Fim</label>
             <input 
-            id="date" 
+            id="date-fim" 
             name="date" 
             type="datetime-local"
             lang="pt-BR">
@@ -86,7 +86,6 @@
             <textarea name="about" id="about"
             placeholder="Escreva sobre os detalhes do evento"></textarea>
           </div>
-
         </fieldset>
       </form>
     </main>
