@@ -1,5 +1,6 @@
 @import url(fields/index.css);
 @import url(fields/time.css);
+@import url(fields/buttons.css);
 
 form{
   margin-top: 2.5rem;
@@ -8,6 +9,7 @@ form{
 fieldset{
   border: none;
   max-width: 35rem;
+
   display: grid;
   gap: 1rem;
 }

@@ -1,0 +1,21 @@
+.button-wrapper{
+  display: flex;
+  max-width: 272px;
+  
+  & .buttons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    appearance: none;
+    width: 100%;
+    height: 3rem;
+    border-radius: .5rem;
+    border: 1px solid var(--input-stroke);
+    margin-top: 31px;
+  }
+
+  
+  & button{
+    
+  }
+}
