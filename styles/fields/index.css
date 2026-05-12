@@ -10,7 +10,7 @@ input, textarea, select{
   font: var(--body-md);
 
   color: var(--placeholder);
-  background-color: var(--input);
+  background-color: var(--input-base);
 }
 
 label{
@@ -27,6 +27,7 @@ select:focus{
   outline: .125rem solid var(--active);
   border: .125rem solid var(--active-secondary);
   outline-offset: 1px;
+  
 }
 
 input[type="datetime-local"]{

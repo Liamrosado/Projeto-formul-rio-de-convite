@@ -12,10 +12,32 @@
     border-radius: .5rem;
     border: 1px solid var(--input-stroke);
     margin-top: 31px;
+    background-color: var(--input-base);
+    font:var(--body-sm);
   }
-
+  
   
   & button{
+    display: flex;
+    color: var(--text-body);
+    align-items: center;
+    width: 8rem;
+    height:2.5rem;
+    gap: 8px;
+    padding: 4px;
+    border-radius: 4px;
+    padding-left: 18px;
+    background-color: transparent;
+    border: unset;
+
+    & img{
+      height: max-content;
+    }
     
+    &:hover{
+      background-color:var(--placeholder);
+      color: var(--text-heading);
+      font-weight: 600;
+    }
   }
 }
