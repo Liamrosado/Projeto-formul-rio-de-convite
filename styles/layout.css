@@ -39,7 +39,7 @@ aside{
   }
 
   & p{
-    font: var(--body-md);
+    font: var(--body);
     color: var(--text-body);
     padding-top: 4px ;
   }

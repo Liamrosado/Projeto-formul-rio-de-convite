@@ -1,17 +1,29 @@
 .button-wrapper{
   display: flex;
-  max-width: 272px;
+  width: 35rem ;
+  min-height: 79px;
+  
+  #endereco{
+    
+    
+    & input[id="address"]{
+      width:17rem;
+      padding-inline: 1rem;
+    }
+
+  } 
   
   & .buttons{
     display: flex;
     justify-content: center;
     align-items: center;
     appearance: none;
-    width: 100%;
+    width: 17rem;
     height: 3rem;
     border-radius: .5rem;
     border: 1px solid var(--input-stroke);
     margin-top: 31px;
+    margin-right: 1rem;
     background-color: var(--input-base);
     font:var(--body-sm);
   }
@@ -41,3 +53,4 @@
     }
   }
 }
+

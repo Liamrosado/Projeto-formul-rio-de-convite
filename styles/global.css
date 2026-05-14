@@ -14,7 +14,7 @@
   --title: bold 1.75rem var(--font-header);
   --title-sm: bold 1.12rem var(--font-header);
 
-  --body-md: 1rem/1.5 var(--font-family);
+  --body: 1rem/1.5 var(--font-family);
   --body-sm: .875rem/1.4 var(--font-family);
   --body-xs: .75rem/1.3 var(--font-family);
 
