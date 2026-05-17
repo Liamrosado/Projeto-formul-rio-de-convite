@@ -54,3 +54,26 @@
   }
 }
 
+.color-wrapper{
+  width: 100%;
+  margin-bottom: 1.75rem;
+  & label{
+    display:inline;
+  }
+
+}
+
+.colors{
+  display: flex;
+  overflow: hidden;
+  max-width: 35rem;
+  padding-top: 1rem;
+  gap: .75rem;
+
+  & button{
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 999px;
+    border: 1px solid var(--shape-button);
+  }
+}

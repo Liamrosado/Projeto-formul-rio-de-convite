@@ -25,14 +25,13 @@
   --placeholder: #869198;
   --input-stroke: #363B40;
   --input-base:#1C1F21;
-
+  --shape-button:#2D3136;
   --active: #59B2FF;
   --active-secondary:#1D6FB6;
 }
 
 body{
-  overflow: hidden;
-
+  overflow: scroll;
 }
 
 img{
