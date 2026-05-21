@@ -80,3 +80,28 @@
     }
   
 }
+
+.theme-wrapper{
+  display: grid;
+  gap:.5rem;
+  width: 35rem;
+  height: 22.5rem;
+  & label{
+    display: inline;
+    width: 100%;
+    height: 0;
+  }
+  
+  .images{
+    display: grid;
+    width: 8.37rem;
+    height: 6.43rem;
+    
+    grid-template-columns: repeat(4,50%);
+    grid-template-rows: repeat(3,100%);
+
+    
+    margin-top: 1rem;
+   
+  }
+}
