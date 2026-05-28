@@ -1,0 +1,26 @@
+.Contact{
+  margin-top: 3rem;
+  margin-bottom: 3rem;
+}
+
+
+input[id="name"]{
+  margin: 12px 0 24px 0 ;
+}
+
+.contato{
+  display: flex;
+  width: 100%;
+  gap: 1rem;
+  justify-content: center;
+  align-items: center;
+  
+  & input{
+    margin-top: .75rem;
+  }
+
+}
+
+.separador{
+  border: 1px solid var(--shape-button);
+}

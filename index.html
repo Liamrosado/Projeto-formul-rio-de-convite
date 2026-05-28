@@ -146,96 +146,103 @@
 
           <div class="theme-wrapper">
             <label for="theme">Tema do evento</label>
-            <div id="tema"></div>
-            <div class="images">
-              <img src="assets/images/Aniversário.svg" alt="aniver">
-              <input 
-              type="button" 
-              name="theme" 
-              id="theme">
+            <div id="tema">
+
+              <div class="images">
+                <img src="assets/images/Aniversário.svg" alt="aniver">
+                <label for="text">Aniversário</label>
+              </div>
+              <div class="images">
+                <img src="assets/images/infantil.svg" alt="juvenil">
+                <label for="text">Infantil</label>
+              </div>
+              <div class="images">
+                <img src="assets/images/formatura.svg" alt="formutura">
+                <label for="text">Formatura</label>
+              </div>
+              <div class="images">
+                <img src="assets/images/casamento.svg" alt="casamento">
+                <label for="text">Casamento</label>
+              </div>
+              <div class="images">
+                <img src="assets/images/Cha de bebe.svg" alt="bebe">
+                <label for="text">Chá de Bebe</label>
+              </div>
+              <div class="images">
+                <img src="assets/images/cha de panela.svg" alt="panela">
+                <label for="text">Chá de panela</label>
+              </div>
+              <div class="images">
+                <img src="assets/images/Carnaval.svg" alt="carnaval">
+                <label for="text">Carnaval</label>
+              </div>
+              <div class="images">
+                <img src="assets/images/Páscoa.svg" alt="pascoa">
+               <label for="text">Páscoa</label>
+              </div>
+              <div class="images">
+                <img src="assets/images/São joão.svg" alt="joão">
+                <label for="text">São João</label>
+              </div>
+              <div class="images">
+                <img src="assets/images/Halloween.svg" alt="halloween">
+                <label for="text">Halloween</label>
+              </div>
+              <div class="images">
+                <img src="assets/images/Natal.svg" alt="natal">
+                <label for="text">Natal</label>
+              </div>
+              <div class="images">
+                <img src="assets/images/Outro.svg" alt="outro">
+                <label for="text">Outro</label>
+              </div>
+
             </div>
-            <div class="images">
-              <img src="assets/images/infantil.svg" alt="juvenil">
-              <input 
-              type="button" 
-              name="theme" 
-              id="theme">
-            </div>
-            <div class="images">
-              <img src="assets/images/formatura.svg" alt="formutura">
-              <input 
-              type="button" 
-              name="theme" 
-              id="theme">
-            </div>
-            <div class="images">
-              <img src="assets/images/casamento.svg" alt="casamento">
-              <input 
-              type="button" 
-              name="theme" 
-              id="theme">
-            </div>
-            <div class="images">
-              <img src="assets/images/Cha de bebe.svg" alt="bebe">
-              <input 
-              type="button" 
-              name="theme" 
-              id="theme">
-            </div>
-            <div class="images">
-              <img src="assets/images/cha de panela.svg" alt="panela">
-              <input 
-              type="button" 
-              name="theme" 
-              id="theme">
-            </div>
-            <div class="images">
-              <img src="assets/images/Carnaval.svg" alt="carnaval">
-              <input 
-              type="button" 
-              name="theme" 
-              id="theme">
-            </div>
-            <div class="images">
-              <img src="assets/images/Páscoa.svg" alt="pascoa">
-              <input 
-              type="button" 
-              name="theme" 
-              id="theme">
-            </div>
-            <div class="images">
-              <img src="assets/images/São joão.svg" alt="joão">
-              <input 
-              type="button" 
-              name="theme" 
-              id="theme">
-            </div>
-            <div class="images">
-              <img src="assets/images/Halloween.svg" alt="halloween">
-              <input 
-              type="button" 
-              name="theme" 
-              id="theme">
-            </div>
-            <div class="images">
-              <img src="assets/images/Natal.svg" alt="natal">
-              <input 
-              type="button" 
-              name="theme" 
-              id="theme">
-            </div>
-            <div class="images">
-              <img src="assets/images/Outro.svg" alt="outro">
-              <input 
-              type="button" 
-              name="theme" 
-              id="theme">
+          </div>
+
+          <div class="input-wrapper flex">
+            <div class="estilo">
+              <label for="style">Estilo</label>
+              <div class="barra">
+                <img src="assets/barra.svg" alt="barra">
+                <label for="dark">Escuro</label>
+              </div>
             </div>
             
-
+            <div class="capa">
+              <label for="logo">Foto de capa</label>
+              <div class="dropzone">
+                <img src="assets/icons/upload.svg" alt="upload">
+                <p>Selecionar</p>
+                <input type="file" name="capa" id="capa" readonly>
+              </div>
+            </div>
           </div>
         </fieldset>
+
+        <fieldset class="Contact">
+          <legend><img src="assets/icons/contact.svg" alt="contato">Dados para contato</legend>
+
+          <div class="input-wrapper">
+            <label for="name">Nome</label>
+            <input type="text" name="name" id="name" placeholder="Nome completo">
+          </div>
+
+          <div class="contato">
+            <div class="gmail">
+              <label for="email">E-mail</label>
+              <input type="email" name="email" id="email" placeholder="exemplo@email.com">
+            </div>
+            
+            <div class="telefone">
+              <label for="phone">Telefone</label>
+              <input type="number" name="phone" id="phone" placeholder="(99) 99999-9999 ">
+            </div>
+          </div>
+
+        </fieldset>
         
+        <div class="separador"></div>
         
       </form>
     </main>

@@ -83,9 +83,10 @@
 
 .theme-wrapper{
   display: grid;
-  gap:.5rem;
   width: 35rem;
+  gap: 1rem;
   height: 22.5rem;
+  margin-bottom: 1.75rem;
   & label{
     display: inline;
     width: 100%;
@@ -96,12 +97,109 @@
     display: grid;
     width: 8.37rem;
     height: 6.43rem;
+    border: 1px solid var(--input-stroke);
+    border-radius:.5rem ;
+    background-color: var(--shape-button);
+    padding: 4px 4px 8px;
     
-    grid-template-columns: repeat(4,50%);
-    grid-template-rows: repeat(3,100%);
 
-    
-    margin-top: 1rem;
-   
+    & label{
+      display: grid;
+      justify-content: center;
+      align-items: center;
+    }
+
   }
+  
+  .images:hover{
+    border: 2px solid var(--active);
+  }
+
+  #tema{
+    display: grid;
+    gap: .5rem;
+    max-width: 35rem;
+    min-height: 20.3125rem;
+    justify-content: center;
+    grid-template-columns: repeat(4,auto);
+    grid-template-rows: repeat(3,auto);
+  }
+}
+
+.estilo{
+  display: flex;
+  width: 11rem;
+  height: 4.93rem;
+  .barra{
+    display: flex;
+    width: 11rem;
+    height: 3rem;
+    align-items: center;
+    margin-top: 1.93rem;
+
+    & label{
+      width: 44px;
+      height: 19px;
+      padding-left: 12px;
+    }
+
+    & img{
+      display: flex;
+
+      width: 4rem;
+      height: 2rem;
+    }
+  }
+}
+
+.capa{
+  width: 23rem;
+  height: 4.93rem;
+  margin-left: 1rem;
+
+  
+  & label[for="logo"]{
+    display: inline;
+    width: 84px;
+  }
+  
+  & .dropzone{
+    width: 7.4375rem;
+    height: 2.5rem;
+    border: 1px solid var(--shape-button);
+    background-color: var(--shape-button);
+    border-radius: .5rem;
+    margin-top: 1rem;
+    font: var(--body-sm);
+    color: var(--text-heading);
+
+    position:relative;
+    
+    display: flex;
+    gap: .5rem;
+    
+    padding: .25rem .75rem;
+
+    & img{
+      width: 1rem;
+    }
+    & img + p{
+      justify-items: center;
+      align-self: center;
+    }
+    & input{
+      
+
+      
+      position:absolute;
+      inset: 0;
+      opacity:0;
+      border: unset;
+      background: none;
+      width: 23rem;
+      padding: 0;
+  
+    }
+  }
+
 }

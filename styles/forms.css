@@ -1,6 +1,7 @@
 @import url(fields/index.css);
 @import url(fields/time.css);
 @import url(fields/buttons.css);
+@import url(fields/contact.css);
 
 form{
   margin-top: 2.5rem;
