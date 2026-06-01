@@ -4,10 +4,13 @@
   min-height: 79px;
   
   #endereco{
-    
-    
+    width:17rem;
+    height: 4.9375rem;
+
+
+
     & input[id="address"]{
-      width:17rem;
+      margin-top: 12px;
       padding-inline: 1rem;
     }
 

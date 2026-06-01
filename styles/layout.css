@@ -3,19 +3,17 @@
   grid-template-columns: 25rem  51.25rem;
   justify-content: center;
   gap: .93rem;
-  height: 100vh;
   background: #131516;
 }
 
 
 main{
-  overflow: auto;
   min-height: 123rem;
   max-width:51.25rem ;
   margin: 1.25rem;
 
   
-  padding: 10.31rem 8.12rem;
+  padding: 5rem 8.12rem;
   
   background-color: #212427 ;
   border-radius: 12px;
@@ -36,6 +34,12 @@ aside{
     font: var(--logo);
     color: #FF598B;
   }
+
+  & img{
+    width: 45.85px;
+    height: 48px;
+  }
+
 
   & p{
     font: var(--body);
