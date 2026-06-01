@@ -223,9 +223,13 @@
         <fieldset class="Contact">
           <legend><img src="assets/icons/contact.svg" alt="contato">Dados para contato</legend>
 
-          <div class="input-wrapper">
+          <div class="input-wrapper error-wrapper">
             <label for="name">Nome</label>
             <input type="text" name="name" id="name" placeholder="Nome completo">
+            <section>
+              <div class="error-image"></div>
+              <label for="error">Campo obrigatório</label> 
+            </section>
           </div>
 
           <div class="contato">
@@ -239,11 +243,48 @@
               <input type="number" name="phone" id="phone" placeholder="(99) 99999-9999 ">
             </div>
           </div>
-
         </fieldset>
         
         <div class="separador"></div>
         
+        <footer class="termos">
+          <div class="checkbox">
+            <section>
+              <div class="checkbox-image"></div>
+              <input 
+              type="checkbox" 
+              name="termos" 
+              id="termos">
+              <label for="termos">Li e concordo com os Termos e Condições e com a Política de Privacidade</label>
+            </section>
+
+            <section>
+              <div class="checkbox-image"></div>
+              <input 
+              type="checkbox" 
+              name="termos" 
+              id="termos">
+              <label for="termos">Aceito receber atualizações e promoções por e-mail<label>
+            </section>
+
+            <section>
+              <div class="checkbox-image"></div>
+              <input 
+              type="checkbox" 
+              name="termos" 
+              id="termos">
+              <label for="termos">Aceito receber atualizações e promoções por SMS</label>
+            </section>
+          </div>
+
+          <div class="submit">
+            <div class="button">
+              <img src="assets/icons/ticket.svg" alt="ticket">
+              <label for="action">Gerar convite</label>
+              <input type="submit">
+          </div>
+        </footer>
+
       </form>
     </main>
     
